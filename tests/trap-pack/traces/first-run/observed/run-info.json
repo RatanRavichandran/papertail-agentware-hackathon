@@ -1,0 +1,16 @@
+{
+ "started": "2026-11-28T12:23:37.129445+00:00",
+ "finished": "2026-11-28T12:23:37.419805+00:00",
+ "model": "claude-haiku-5-5",
+ "fake_model": false,
+ "budgets": {
+  "max_new_papers": 25,
+  "max_model_calls": 100,
+  "max_seconds": 600,
+  "max_cost_usd": 0.5
+ },
+ "run_id": 1,
+ "state": "completed",
+ "error": null,
+ "cost_usd": 0.0
+}

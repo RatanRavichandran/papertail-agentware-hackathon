@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "d89271e1b4c7e17d933d0abfb17c0c58fd0cfb7b1384dad851663d5fbe43b6e4",
+ "recorded_at": "2026-11-28T08:35:57+00:00",
+ "response": {
+  "id": "msg_011ChV28vAoVuEPeAmyYDdEz",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"RetinaDemo\",\"condition\":\"referable_dr\",\"setting\":\"primary_care\",\"threshold\":\"manufacturer_default\",\"unit\":\"patient\",\"category_quotes\":{\"condition\":\"RetinaDemo was evaluated for referable diabetic retinopathy in a primary care clinic.\",\"setting\":\"RetinaDemo was evaluated for referable diabetic retinopathy in a primary care clinic.\",\"threshold\":\"The manufacturer's default threshold was used.\",\"unit\":\"All analyses were performed per patient.\"},\"sensitivity\":{\"value\":0.91,\"ci_low\":0.86,\"ci_high\":0.945,\"successes\":182,\"total\":200,\"quote\":\"Sensitivity was 91.0% (95% CI 86.0-94.5; 182/200)\"},\"specificity\":{\"value\":0.88,\"ci_low\":0.84,\"ci_high\":0.91,\"quote\":\"Specificity was 88.0% (95% CI 84.0-91.0).\"},\"details\":[{\"field\":\"sample_size\",\"value\":\"640\",\"quote\":\"In all, 640 invented patients were enrolled.\"}]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2734,
+   "output_tokens": 952,
+   "output_tokens_details": {
+    "thinking_tokens": 581
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

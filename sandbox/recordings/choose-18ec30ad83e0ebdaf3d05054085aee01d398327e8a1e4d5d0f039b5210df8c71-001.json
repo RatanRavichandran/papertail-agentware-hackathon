@@ -1,0 +1,18 @@
+{
+ "label": "MOCK recorded response, hand-written for a synthetic sandbox file; no model was called",
+ "task": "choose",
+ "content_hash": "18ec30ad83e0ebdaf3d05054085aee01d398327e8a1e4d5d0f039b5210df8c71",
+ "response": {
+  "stop_reason": "end_turn",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"query_ids\": [\"all\", \"validation\"]}"
+   }
+  ],
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ }
+}

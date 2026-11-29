@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "d0e60b8cc8e996d928f1d7f77ef3f0cccdb1a908ba4472a7655abaf1f6b7f700",
+ "recorded_at": "2026-11-27T22:19:55+00:00",
+ "response": {
+  "id": "msg_011ChUDA8tpdhayo9hx7JWYy",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"IDx-DR\",\"condition\":\"not_stated\",\"setting\":\"other\",\"threshold\":\"not_stated\",\"unit\":\"not_stated\",\"category_quotes\":{\"condition\":\"\",\"setting\":\"in a real-world clinical setting\",\"threshold\":\"\",\"unit\":\"\"},\"sensitivity\":{\"value\":0.944,\"quote\":\"sensitivity 94.4%; specificity 90.5%\"},\"specificity\":{\"value\":0.905,\"quote\":\"sensitivity 94.4%; specificity 90.5%\"},\"details\":[{\"field\":\"sample_size\",\"value\":\"875\",\"quote\":\"involved 875 diabetic patients\"},{\"field\":\"study_type\",\"value\":\"prospective cross-sectional study\",\"quote\":\"This prospective cross-sectional study involved 875 diabetic patients\"},{\"field\":\"reference_standard\",\"value\":\"mydriatic fundus examination\",\"quote\":\"IDx-DR results were compared with mydriatic fundus examination (gold standard)\"}]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3031,
+   "output_tokens": 1022,
+   "output_tokens_details": {
+    "thinking_tokens": 701
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

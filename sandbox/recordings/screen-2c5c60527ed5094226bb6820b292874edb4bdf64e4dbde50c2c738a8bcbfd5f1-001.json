@@ -1,0 +1,18 @@
+{
+ "label": "MOCK recorded response, hand-written for a synthetic sandbox file; no model was called",
+ "task": "screen",
+ "content_hash": "2c5c60527ed5094226bb6820b292874edb4bdf64e4dbde50c2c738a8bcbfd5f1",
+ "response": {
+  "stop_reason": "end_turn",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"relevant\": true, \"reason\": \"MOCK: a synthetic accuracy evaluation of a watched system\"}"
+   }
+  ],
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ }
+}

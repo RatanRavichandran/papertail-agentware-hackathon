@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "cce26592e08db0dc9cd1ef89b1a9d31fd7a7fd192e4ef7fb07df9a72740de351",
+ "recorded_at": "2026-11-27T22:19:42+00:00",
+ "response": {
+  "id": "msg_011ChUD9Z3brfHnUp2KA6vUV",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS8AYKEAgUGAI4AUIIdGhpbmtpbmcSDHQhGSsgm2a2+Cw5bRoMOcfAxmACvf6IMBtzIjCzpXu51vJKi08pDEQolnIJ/iMFzBzOtF+eREiM5/Vd6OGk6UJD2vU2jb5NqPSj0IsqjQYY3MaIg8T69omQjWDuVQg/sNHnYHpF2RtbSbwMrrKvC9vWShegAObJC8FIluveKwFB0v8WyMfHYeThxh7s1FIdbReYeNwTm10dkbMigOmNGN0f9gRXW4eGiePFGRb8i84hwMxfYZmQpj5uyVJ5f3FGcfXgJxPTcyfxb9k9tP5pBOQfUApc0iX5qmojUCJDNi9Vm8WSn1vbNA+A7yJQtpzzL+Ao6bl/l4PL8GUAwGCblwjuGleF10XIzGBJE7RJz43AJrPd2Q2Z3zUAXP8vTykQP+88iZmyoXuPa3G6Adj7g9eyhnFNAdi4WtLEY3cj2ZjBf+R6U5Oww86p3i2ds4aUC6YEJI3XVdrDfLoUaTUkcXT88ShEcxPLVmso3sjabm5CTtRWNxYirBaVc4vJgGJC2q/ASQOIbXIpCR6IeWizVvi6/8Lc22UyLwPKYRPFh7CYIkTJjbyGP7xz6OA2UuQRTsuVEq19ivTN4E5opAkogXiQiweqYgasLJoSisrhYbpCFnXdZbP6gawcb0q9Nzc2NOo/9xgEffK+Qw2uxFP/YJPJokctzWH+Vwdqf8Dr2vRzwxpzPXI56INm8WErBX1e2rZLWZ2L8lsPZR6SaPnbsLoRx5hHc4dL5fuWDpMf8hfm9SPVLS/b7/oofzucaJN8cOei428LMUwVqznliEEj5xOE99X/MN18gMMbNtJfeqo5LRM70RSag5kthflh9sAiXTrjTGz/g8xGRHvvzVT75Ih5cjGiRECTrYO5biwImaXHFnkLOLZlmCKNN223VLtifGc7IHnNauIDcXZFNARS+ZV2VZfn2yOLeMF0/NrvAZ0HYYMF6nlY7XWDh0hemc0dW/Ii27NoSgpEbIqklZU0OGuQXl4hFI28qdHAcg0wfChdUVuEi43OAHlv5sJE4/dQaYSaLSvfQznwGJ64ngLJAxRzvbbpRhRou5Z3MD8VCURjMNb2/+25DCnUAIuuAVTo6OVIsU/M4yQhFuu3xcXH1FoUEJlR+ILfyOqd6fJf0g5rf773ESge8YKUqnvGGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3158,
+   "output_tokens": 84,
+   "output_tokens_details": {
+    "thinking_tokens": 75
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

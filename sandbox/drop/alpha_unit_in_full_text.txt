@@ -1,0 +1,2 @@
+SYNTHETIC SANDBOX FIXTURE: unit only in the full text
+Invented data, not a real study. We evaluated Synthetica-Alpha for referable diabetic retinopathy in primary care. RESULTS: Using non-mydriatic images at the manufacturer's default operating point, sensitivity was 93.0% (95% CI, 90.0%-96.0%) and specificity was 89.0% (95% CI, 87.0-91.0).

@@ -1,0 +1,2 @@
+track = "Research & Study"
+pitch = "An unattended agent that watches PubMed, checks reported sensitivity and specificity against claims about a named diabetic retinopathy AI system, and opens review tasks with the quoted evidence."

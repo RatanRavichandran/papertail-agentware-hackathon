@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "60d586420742182529d8b404e20e41c7f7cac23a5faafc16b3821f7fd4515e01",
+ "recorded_at": "2026-11-28T14:08:01+00:00",
+ "response": {
+  "id": "msg_011ChVTTgg8nYir7b3abRj8V",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"EyeArt\",\"condition\":\"vision_threatening_dr\",\"setting\":\"not_stated\",\"threshold\":\"not_stated\",\"unit\":\"not_stated\",\"category_quotes\":{\"condition\":\"detecting around 98.5% of vision-threatening DR\",\"setting\":\"\",\"threshold\":\"\",\"unit\":\"\"},\"sensitivity\":{\"value\":0.985,\"quote\":\"The EyeArt modality demonstrated exceptional sensitivity across diverse populations, detecting around 98.5% of vision-threatening DR\"},\"details\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3265,
+   "output_tokens": 701,
+   "output_tokens_details": {
+    "thinking_tokens": 517
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

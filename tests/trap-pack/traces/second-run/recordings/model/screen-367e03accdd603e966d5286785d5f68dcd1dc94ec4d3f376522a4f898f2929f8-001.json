@@ -1,0 +1,40 @@
+{
+ "task": "screen",
+ "content_hash": "367e03accdd603e966d5286785d5f68dcd1dc94ec4d3f376522a4f898f2929f8",
+ "recorded_at": "2026-11-28T14:11:24+00:00",
+ "response": {
+  "id": "msg_011ChVTioWZFNEn2NSUztUrG",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"relevant\": false, \"reason\": \"The document is a sensor log of temperature and humidity readings, not research evaluating the diagnostic accuracy of any watched system for diabetic retinopathy.\"}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 844,
+   "output_tokens": 67,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

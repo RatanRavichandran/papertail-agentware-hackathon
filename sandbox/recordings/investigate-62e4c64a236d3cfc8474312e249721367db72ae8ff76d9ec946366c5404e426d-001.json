@@ -1,0 +1,18 @@
+{
+ "label": "MOCK recorded response, hand-written for a synthetic sandbox file; no model was called",
+ "task": "investigate",
+ "content_hash": "62e4c64a236d3cfc8474312e249721367db72ae8ff76d9ec946366c5404e426d",
+ "response": {
+  "stop_reason": "end_turn",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"tool\": \"list_sections\", \"section_id\": \"\", \"query\": \"\"}"
+   }
+  ],
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ }
+}

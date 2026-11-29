@@ -1,0 +1,8 @@
+{
+ "url": "https://api.crossref.org/works?filter=updates:10.3390%2Fhealthcare14162587&rows=100",
+ "request": "",
+ "status": 200,
+ "location": null,
+ "synthetic": false,
+ "body": "eyJzdGF0dXMiOiJvayIsIm1lc3NhZ2UtdHlwZSI6IndvcmstbGlzdCIsIm1lc3NhZ2UtdmVyc2lvbiI6IjEuMC4wIiwibWVzc2FnZSI6eyJmYWNldHMiOnt9LCJ0b3RhbC1yZXN1bHRzIjowLCJpdGVtcyI6W10sIml0ZW1zLXBlci1wYWdlIjoxMDAsInF1ZXJ5Ijp7InN0YXJ0LWluZGV4IjowLCJzZWFyY2gtdGVybXMiOm51bGx9fX0="
+}

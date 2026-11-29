@@ -1,0 +1,9 @@
+SYNTHETIC TEST FIXTURE: Veltrix-DR accuracy in primary care
+
+Methods: Fundus photographs from 620 patients were captured in primary care and images
+were sent to a reading centre. We deleted duplicate records before analysis.
+Results: Veltrix-DR detected referable diabetic retinopathy with a sensitivity of
+91.0% and a specificity of 88.0% per patient at the manufacturer default threshold.
+
+PMID: 90000001
+DOI: 10.5555/synthetic.0001.

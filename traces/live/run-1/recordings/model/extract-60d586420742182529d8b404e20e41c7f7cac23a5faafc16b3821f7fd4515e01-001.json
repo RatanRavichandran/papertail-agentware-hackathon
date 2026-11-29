@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "60d586420742182529d8b404e20e41c7f7cac23a5faafc16b3821f7fd4515e01",
+ "recorded_at": "2026-11-27T22:19:11+00:00",
+ "response": {
+  "id": "msg_011ChUD74FSij3vdaA5h1RSW",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"EyeArt\",\"condition\":\"vision_threatening_dr\",\"setting\":\"not_stated\",\"threshold\":\"not_stated\",\"unit\":\"not_stated\",\"category_quotes\":{\"condition\":\"detecting around 98.5% of vision-threatening DR\",\"setting\":\"\",\"threshold\":\"\",\"unit\":\"\"},\"sensitivity\":{\"value\":0.985,\"quote\":\"The EyeArt modality demonstrated exceptional sensitivity across diverse populations, detecting around 98.5% of vision-threatening DR\"},\"details\":[{\"field\":\"population\",\"value\":\"diverse populations\",\"quote\":\"The EyeArt modality demonstrated exceptional sensitivity across diverse populations\"}]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3255,
+   "output_tokens": 833,
+   "output_tokens_details": {
+    "thinking_tokens": 599
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

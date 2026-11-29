@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "label": "SYNTHETIC SANDBOX FIXTURE: an invented retraction notice for the invented paper sandbox/drop/beta_contesting.txt. No real paper was retracted.",
+  "notices": [
+    {
+      "from_run": 2,
+      "kind": "retraction",
+      "content_hash": "2728ca8bf77e44a1a2ee16d6182b41ec18c8d9f9b04151d8db042d1855f46744",
+      "reference": "doi:10.0000/synthetic-retraction-notice"
+    }
+  ]
+}

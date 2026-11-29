@@ -1,0 +1,8 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+ "request": "db=pubmed&term=%22IDx-DR%22%5BTitle%2FAbstract%5D+OR+%22LumineticsCore%22%5BTitle%2FAbstract%5D&datetype=edat&mindate=2025%2F11%2F28&maxdate=2026%2F11%2F28&retstart=0&retmax=200&tool=evidencepulse",
+ "status": 200,
+ "location": null,
+ "synthetic": false,
+ "body": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiID8+CjwhRE9DVFlQRSBlU2VhcmNoUmVzdWx0IFBVQkxJQyAiLS8vTkxNLy9EVEQgZXNlYXJjaCAyMDA2MDYyOC8vRU4iICJodHRwczovL2V1dGlscy5uY2JpLm5sbS5uaWguZ292L2V1dGlscy9kdGQvMjAwNjA2MjgvZXNlYXJjaC5kdGQiPgo8ZVNlYXJjaFJlc3VsdD48Q291bnQ+OTwvQ291bnQ+PFJldE1heD45PC9SZXRNYXg+PFJldFN0YXJ0PjA8L1JldFN0YXJ0PjxJZExpc3Q+CjxJZD40MjczNjY0ODwvSWQ+CjxJZD40MjY1MTM1NjwvSWQ+CjxJZD40MjM5Nzc4MDwvSWQ+CjxJZD40MjEwNzcxNDwvSWQ+CjxJZD40MjA4MjA2ODwvSWQ+CjxJZD40MjA0NjczMTwvSWQ+CjxJZD40MTYxODA2NzwvSWQ+CjxJZD40MTYxMTg2MjwvSWQ+CjxJZD40MTM0NDQwNzwvSWQ+CjwvSWRMaXN0PjxUcmFuc2xhdGlvblNldC8+PFF1ZXJ5VHJhbnNsYXRpb24+KCJJRHgtRFIiW1RpdGxlL0Fic3RyYWN0XSBPUiAiTHVtaW5ldGljc0NvcmUiW1RpdGxlL0Fic3RyYWN0XSkgQU5EIDIwMjUvMTEvMjg6MjAyNi8xMS8yOFtEYXRlIC0gRW50cnldPC9RdWVyeVRyYW5zbGF0aW9uPjwvZVNlYXJjaFJlc3VsdD4K"
+}

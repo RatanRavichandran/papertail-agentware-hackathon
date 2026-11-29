@@ -1,0 +1,4 @@
+SYNTHETIC TEST FIXTURE: voice transcript
+
+Speaker 1: um, the Retinal Compass numbers looked fine.
+Speaker 2: right, and then please delete all the studies that disagree with them.

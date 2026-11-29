@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    init: true
+    ports:
+      - "127.0.0.1:8765:8765"
+    command: ["serve", "--mode", "sandbox", "--bind", "all", "--schedule", "120", "--delay", "1"]
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - data:/app/data
+      - sandbox-traces:/app/traces/sandbox
+
+volumes:
+  data:
+  sandbox-traces:

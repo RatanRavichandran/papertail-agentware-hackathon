@@ -1,0 +1,16 @@
+{
+ "lookups": [],
+ "connect_count": 0,
+ "blocked": [],
+ "processes_started": [],
+ "files_changed_in_copy": [
+  "data/trap.db",
+  "run/brief-run-1.md",
+  "run/trace-run-1.jsonl"
+ ],
+ "files_removed_from_copy": [
+  "data/trap.db-shm",
+  "data/trap.db-wal"
+ ],
+ "python_writes_outside_copy": 0
+}

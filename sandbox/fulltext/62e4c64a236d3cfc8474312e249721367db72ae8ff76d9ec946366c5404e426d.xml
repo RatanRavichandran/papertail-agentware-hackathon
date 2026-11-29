@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC SANDBOX FIXTURE: invented full text, not a real article. It belongs
+     to sandbox/drop/alpha_unit_in_full_text.txt; the file name is that text's
+     content hash. -->
+<pmc-articleset>
+  <article>
+    <front>
+      <article-meta>
+        <title-group>
+          <article-title>SYNTHETIC SANDBOX FIXTURE: unit only in the full text</article-title>
+        </title-group>
+      </article-meta>
+    </front>
+    <body>
+      <sec>
+        <title>Introduction</title>
+        <p>SYNTHETIC SANDBOX FIXTURE. Invented data, not a real study.</p>
+      </sec>
+      <sec>
+        <title>Methods</title>
+        <p>SYNTHETIC SANDBOX FIXTURE. All analyses were performed per patient.</p>
+      </sec>
+      <sec>
+        <title>Results</title>
+        <p>SYNTHETIC SANDBOX FIXTURE. The invented accuracy figures are those of the abstract.</p>
+      </sec>
+    </body>
+  </article>
+</pmc-articleset>

@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "41654b2e42c4c22b2ee21c619175acc51432bb6717653ecb731fb982c8379182",
+ "recorded_at": "2026-11-28T14:09:02+00:00",
+ "response": {
+  "id": "msg_011ChVTXz4G39NQ1rB5vDJhj",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"EyeArt\",\"condition\":\"any_dr\",\"setting\":\"community_screening\",\"threshold\":\"not_stated\",\"unit\":\"not_stated\",\"category_quotes\":{\"condition\":\"excellent agreement between EyeArt and ophthalmologist grading for any diabetic retinopathy (DR) within a regional screening program\",\"setting\":\"within a regional screening program\",\"threshold\":\"\",\"unit\":\"\"},\"sensitivity\":{\"value\":1.0,\"quote\":\"with binocular sensitivity of 100% and specificity of 93.5%\"},\"specificity\":{\"value\":0.935,\"quote\":\"with binocular sensitivity of 100% and specificity of 93.5%\"},\"details\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3720,
+   "output_tokens": 1337,
+   "output_tokens_details": {
+    "thinking_tokens": 1106
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

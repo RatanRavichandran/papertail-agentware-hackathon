@@ -1,0 +1,74 @@
+# EvidencePulse live watchlist: real PubMed searches and Claude Haiku.
+#
+# DEMO CONFIGURATION. The minimums below were entered by the researcher to
+# demonstrate the software. They are not clinical standards, not regulatory
+# figures and not statements about any product. Each claim is a question for
+# the evidence review to check, not a description of what the system does.
+#
+# Record counts: the first live run (2026-11-28 IST, searching the previous 365
+# days) found 2 for AEYE-DS, 9 for EyeArt and 9 for IDx-DR/LumineticsCore, with
+# overlap. Counts change as PubMed changes. Those numbers come from that run's
+# trace (traces/live/run-1); its brief does not list them. Briefs written by the
+# current code have a Searches section.
+#
+# Needs ANTHROPIC_API_KEY in .env or in the environment.
+# Relative paths are from the project folder (the folder above config/).
+
+mode = "live"
+
+[paths]
+database = "data/live.db"             # separate from sandbox mode
+output = "traces/live"                # run-<id>/ holds brief, trace, recordings
+drop_folder = "inbox/live"            # optional real documents; never verified
+
+# The model. Without this table it is Claude Haiku. To use OpenAI instead
+# (needs OPENAI_API_KEY; not yet tried against the live service), remove the "#"
+# from the next three lines. Only models with a price in the code are accepted.
+# [model]
+# provider = "openai"
+# name = "gpt-6-luna"
+
+[schedule]
+interval_seconds = 86400
+
+[budgets]                             # per run (spec section 10)
+max_new_papers = 25
+max_model_calls = 100
+max_seconds = 600
+max_cost_usd = 0.50
+
+[[claims]]
+id = "LIVE-IDXDR-1"
+wording = "Demo configuration entered by the researcher, not a clinical standard and not a statement about this product: do published per-patient results for IDx-DR (also searched as LumineticsCore) on more-than-mild diabetic retinopathy in primary care, at the manufacturer's default threshold, reach a sensitivity of at least 85% and a specificity of at least 80%?"
+system = "IDx-DR"
+aliases = ["LumineticsCore"]
+condition = "more_than_mild_dr"
+setting = "primary_care"
+threshold = "manufacturer_default"
+unit = "patient"
+min_sensitivity = 0.85
+min_specificity = 0.80
+
+[[claims]]
+id = "LIVE-EYEART-1"
+wording = "Demo configuration entered by the researcher, not a clinical standard and not a statement about this product: do published per-patient results for EyeArt on more-than-mild diabetic retinopathy in primary care, at the manufacturer's default threshold, reach a sensitivity of at least 85% and a specificity of at least 80%?"
+system = "EyeArt"
+aliases = []
+condition = "more_than_mild_dr"
+setting = "primary_care"
+threshold = "manufacturer_default"
+unit = "patient"
+min_sensitivity = 0.85
+min_specificity = 0.80
+
+[[claims]]
+id = "LIVE-AEYEDS-1"
+wording = "Demo configuration entered by the researcher, not a clinical standard and not a statement about this product: do published per-patient results for AEYE-DS on more-than-mild diabetic retinopathy in primary care, at the manufacturer's default threshold, reach a sensitivity of at least 85% and a specificity of at least 80%?"
+system = "AEYE-DS"
+aliases = []
+condition = "more_than_mild_dr"
+setting = "primary_care"
+threshold = "manufacturer_default"
+unit = "patient"
+min_sensitivity = 0.85
+min_specificity = 0.80

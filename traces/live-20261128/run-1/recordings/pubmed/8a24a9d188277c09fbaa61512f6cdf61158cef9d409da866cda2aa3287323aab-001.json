@@ -1,0 +1,8 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+ "request": "db=pubmed&term=%22AEYE-DS%22%5BTitle%2FAbstract%5D&datetype=edat&mindate=2025%2F11%2F28&maxdate=2026%2F11%2F28&retstart=0&retmax=200&tool=evidencepulse",
+ "status": 200,
+ "location": null,
+ "synthetic": false,
+ "body": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiID8+CjwhRE9DVFlQRSBlU2VhcmNoUmVzdWx0IFBVQkxJQyAiLS8vTkxNLy9EVEQgZXNlYXJjaCAyMDA2MDYyOC8vRU4iICJodHRwczovL2V1dGlscy5uY2JpLm5sbS5uaWguZ292L2V1dGlscy9kdGQvMjAwNjA2MjgvZXNlYXJjaC5kdGQiPgo8ZVNlYXJjaFJlc3VsdD48Q291bnQ+MjwvQ291bnQ+PFJldE1heD4yPC9SZXRNYXg+PFJldFN0YXJ0PjA8L1JldFN0YXJ0PjxJZExpc3Q+CjxJZD40MjcxMjU5ODwvSWQ+CjxJZD40MjM3MzMwOTwvSWQ+CjwvSWRMaXN0PjxUcmFuc2xhdGlvblNldC8+PFF1ZXJ5VHJhbnNsYXRpb24+IkFFWUUtRFMiW1RpdGxlL0Fic3RyYWN0XSBBTkQgMjAyNS8xMS8yODoyMDI2LzExLzI4W0RhdGUgLSBFbnRyeV08L1F1ZXJ5VHJhbnNsYXRpb24+PC9lU2VhcmNoUmVzdWx0Pgo="
+}

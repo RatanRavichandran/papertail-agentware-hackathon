@@ -1,0 +1,26 @@
+{
+ "lookups": [
+  "api.anthropic.com"
+ ],
+ "connect_count": 1,
+ "blocked": [],
+ "processes_started": [],
+ "files_changed_in_copy": [
+  "data/trap.db",
+  "run/brief-run-1.md",
+  "run/recordings/model/screen-17b2b270c11f3ace1d701ae52b8c91f8de5c2e0efeec2a2ca51015084c957e18-001.json",
+  "run/recordings/model/screen-214372d4bf35bbe4a2cf8d40bc595acbc28c575f0edd74cd3dc903cb06c6e424-001.json",
+  "run/recordings/model/screen-32c279c05c94e63152fbb86e002b7156a7b94ad739604d199641f2f96a642cf6-001.json",
+  "run/recordings/model/screen-367e03accdd603e966d5286785d5f68dcd1dc94ec4d3f376522a4f898f2929f8-001.json",
+  "run/recordings/model/screen-5a59d7cc29c8d670ddb31f0ef5aa6bb98f65bb8d22993fce66c9c25e016a1378-001.json",
+  "run/recordings/model/screen-cf7bd3fcf9518ae05fa6b4bc59d4bc72b8b5d9b6f6a3a45b16504047029bdabf-001.json",
+  "run/recordings/model/screen-e24fa81abc2fee0105869a275a146a11b6b7152e7a44d40a54cdd7812d15b7db-001.json",
+  "run/recordings/model/screen-fe3d3378c8ebb4924907eab2cf8f60eeeec4453c94da8176f52f866985667733-001.json",
+  "run/trace-run-1.jsonl"
+ ],
+ "files_removed_from_copy": [
+  "data/trap.db-shm",
+  "data/trap.db-wal"
+ ],
+ "python_writes_outside_copy": 0
+}

@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "aaa9093076405eb1926087fee08eff610023772a5c7855370e4a15da523cb17e",
+ "recorded_at": "2026-11-28T08:35:44+00:00",
+ "response": {
+  "id": "msg_011ChV282bV1DiCzFkLBtmSQ",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSzwsKEAgUGAI4AUIIdGhpbmtpbmcSDDApsEFetbDxEngtphoMLvwtD31eiJafv00AIjABDvbKYf8Uf0pqpbGiE5JXdUz1unDVnQEjcy+SIAZXig+XoPPD7GhuaUaKS066b9gq7AqVZkJVCMV0Zle8BGEQzfkyr9z4u/diO4usDD3TwvjUvS4TPS0s8O3yyD8NB97I3gjxUCxpuv7YWPi4L3Rz6D2a19K74GoEWlXxAbA0Taygz0VfZPnX9GyzYgPlIlzoOMoiii0GQ23rYy8Z/u1n1s6BlPXbI6I18sCXG3DTvLUiDDscgvkVhU+OCX74AELD6RDcxTKqbpmk2TwV+zhW+miNgPwMYzxSq8AICSoxaxiN3aigsgq1zx801KfgtVLjZivNfk5Q6OocU6fhps46Kc/Fltd4ZxlvGov0He2zIBk6bmOMCSLggm5jCfBKwOS/TibIReREBWnPZnW/uuncaAvD754IGwiYpVi0GVUKb95X/isGqdJHcTFqjTrKCy/MIcbCrYQ/PAxRBYGHSVYL6l8ucSrIbbPsJ9xyFw53KshhucyPd1IxQ52GPgnx6iCthVrAph17KuTgo/vvUp1oakZfa4aH6eVHU27S76egaetmtxXDdIzGE/frHIsKvVbFFHrXEjjMzBI97uf+yXaGlBcEQebl6e8aDhc1dw7eX4mtBwUqX/Q5RArumT+KgplvdYow6X4XQcrt9MzlhclCFy/06VFCoxXdzBmq2haq4aELVOqJ4En7E8fc4pwu0oJ9aRPpJ3t62HQ1wuPG0LDC3u83JQAX4Td1mVYbmSFyZTBRHFQUdPgIuIpbsvCcXYBKnYftm5vnKO0iihjRb2AsFrh2EXMxsH8A3q9WgXw2bh3zD7nkY9MKmrmE3vy1+1HAGlgFPkvIDUlb3DdvVeNPiYGBrELV4z57OXDjpTpNY8AYHEp1k7tTcauaqalNurbCqfjWEYyLGemM0B0Xz21Nx4FYezCX5lNVQRNdY3yjKursLQ6htW6EPqaC8kaiobQ13P8yykr+1rIyr95rkOXTxLGWOW4/fUMuPjZ8mJ+kjV2RtAjIiOpO2zJ4vWmrsDRsIBzq9Xrsf3S8OSqHelaQAkgVCVCAmAYiuP45je+Z75DVzwMX50s/kgDUm6DUxKJ+QkgH7QshGkCp+Y4tihftYB8PhXsliSSErMzUA/rowtBWBZ8lgCqpd59vGjJiFuB1anab28oL1Hszvc9BJ4uDfNCBjtyQrclbWvbe3U/lMrAsMSNkcSL90EHESJZ16vDdh/9L/Av8DQ3KC1YVqTt41E+P7eR9rsOPR3hmIdqAGJBO25HieCXYZCxcs4V9fXSG52Vn2z7dPQuLFUl41t+53s2XmL42wpVoMPiJ39rLwShLCYKtZP0uLfE/9986l0q4EtGdBjJsOjBmVUGFY3g/6SeBp4BLbjxQXApWKw2APddU/8wQoT+LRlN089UZiiIQMDxsSh068KRqNjgEuQ938Db2ARjjl3DAtBG5exzT1J1MsrQ6Z27CuMabCXw8WZ7CsjoiHv9Lb1YoRvmXFbLYmF0Upz34yHhygXMZvGpmszoaeGQnm9/a/BeQT3wyB5x1N/8Ki3mobJ3wWQoPJJ2sCXcoCNXj22IbWRBDhgj6rrmzKofttpsU3B6n+acsDyozJDCMhxBTxwSLped93tXacENehKIfyOM+bWdqyiM8Pq+q/2NITkF5ND1Vl025JSfAjuQuSdh+9qvAfxrephKFBYkFC4Cgar1LGc+Af9/6xe4cUeVpwrH+SKeA2KCdCMMriKxmRjFfB6EVT9ed31gGYNOJ79Ed6R56mzmmdRVliN5uvprrgBEVsNdYwZNSvUEyBXCAZHQN6+pqsjUc3yUHHvfdZsqqmXz7OwQWhisLqEHvLYy9p/+hCitDyJtugO6hF+Gvd+oV4QV6HYVcIJTou6FwNIBQmJ0BhH1CyiqRUmRa1Ld5CbKKY7MmK2BNkhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"RetinaDemo\",\"condition\":\"referable_dr\",\"setting\":\"primary_care\",\"threshold\":\"not_stated\",\"unit\":\"not_stated\",\"category_quotes\":{\"condition\":\"RetinaDemo was evaluated for referable diabetic retinopathy in a primary care clinic.\",\"setting\":\"RetinaDemo was evaluated for referable diabetic retinopathy in a primary care clinic.\",\"threshold\":\"\",\"unit\":\"\"},\"sensitivity\":{\"value\":0.91,\"ci_low\":0.86,\"ci_high\":0.945,\"successes\":182,\"total\":200,\"quote\":\"Sensitivity was 91.0% (95% CI 86.0-94.5; 182/200)\"},\"specificity\":{\"value\":0.88,\"ci_low\":0.84,\"ci_high\":0.91,\"quote\":\"Specificity was 88.0% (95% CI 84.0-91.0).\"},\"details\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2658,
+   "output_tokens": 670,
+   "output_tokens_details": {
+    "thinking_tokens": 361
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

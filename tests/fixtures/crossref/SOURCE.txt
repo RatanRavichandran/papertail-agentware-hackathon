@@ -1,0 +1,8 @@
+recorded-updates-S0140-6736-97-11096-0.json is a REAL recorded response, saved
+byte for byte on 2026-11-28 from one GET of
+  https://api.crossref.org/works?filter=updates:10.1016%2FS0140-6736%2897%2911096-0
+sent with the user agent "evidencepulse" and no email address or key. It holds
+public bibliographic metadata of two published notices (a 2004 correction and
+the 2010 retraction of that article, both with source "retraction-watch").
+
+Every other Crossref answer in the tests is synthetic and built in the test code.

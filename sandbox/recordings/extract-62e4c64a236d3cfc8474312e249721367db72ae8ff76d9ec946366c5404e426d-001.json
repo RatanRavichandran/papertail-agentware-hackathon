@@ -1,0 +1,18 @@
+{
+ "label": "MOCK recorded response, hand-written for a synthetic sandbox file; no model was called",
+ "task": "extract",
+ "content_hash": "62e4c64a236d3cfc8474312e249721367db72ae8ff76d9ec946366c5404e426d",
+ "response": {
+  "stop_reason": "end_turn",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"results\": [{\"system\": \"Synthetica-Alpha\", \"condition\": \"referable_dr\", \"setting\": \"primary_care\", \"threshold\": \"manufacturer_default\", \"unit\": \"not_stated\", \"category_quotes\": {\"condition\": \"referable diabetic retinopathy\", \"setting\": \"primary care\", \"threshold\": \"at the manufacturer's default operating point\", \"unit\": \"\"}, \"sensitivity\": {\"value\": 0.93, \"ci_low\": 0.9, \"ci_high\": 0.96, \"quote\": \"sensitivity was 93.0% (95% CI, 90.0%-96.0%)\"}, \"specificity\": {\"value\": 0.89, \"ci_low\": 0.87, \"ci_high\": 0.91, \"quote\": \"specificity was 89.0% (95% CI, 87.0-91.0)\"}, \"details\": []}]}"
+   }
+  ],
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ }
+}

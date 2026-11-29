@@ -1,0 +1,9 @@
+From: sender@example.invalid
+Subject: SYNTHETIC TEST FIXTURE: cut off message
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="SYNTH"
+
+--SYNTH
+Content-Type: text/plain
+
+Veltrix-DR had a sensitivity of

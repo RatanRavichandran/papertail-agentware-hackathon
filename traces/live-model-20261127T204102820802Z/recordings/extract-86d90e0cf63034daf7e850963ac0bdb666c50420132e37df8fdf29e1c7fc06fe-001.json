@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "86d90e0cf63034daf7e850963ac0bdb666c50420132e37df8fdf29e1c7fc06fe",
+ "recorded_at": "2026-11-27T20:41:09+00:00",
+ "response": {
+  "id": "msg_011ChU5dLHkHBKtoymjsppyw",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"RetinaDemo\",\"condition\":\"referable_dr\",\"setting\":\"primary_care\",\"threshold\":\"manufacturer_default\",\"unit\":\"patient\",\"category_quotes\":{\"condition\":\"RetinaDemo was evaluated for referable diabetic retinopathy in a primary care clinic.\",\"setting\":\"RetinaDemo was evaluated for referable diabetic retinopathy in a primary care clinic.\",\"threshold\":\"The manufacturer's default threshold was used.\",\"unit\":\"Analysis was per patient.\"},\"sensitivity\":{\"value\":0.91,\"ci_low\":0.86,\"ci_high\":0.945,\"successes\":182,\"total\":200,\"quote\":\"Sensitivity was 91.0% (95% CI 86.0-94.5; 182/200).\"},\"specificity\":{\"value\":0.88,\"ci_low\":0.84,\"ci_high\":0.91,\"quote\":\"Specificity was 88.0% (95% CI 84.0-91.0).\"},\"details\":[{\"field\":\"sample_size\",\"value\":\"640\",\"quote\":\"A total of 640 patients were enrolled.\"}]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2691,
+   "output_tokens": 809,
+   "output_tokens_details": {
+    "thinking_tokens": 442
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "label": "SYNTHETIC SANDBOX FIXTURE: invented search results and invented papers about the invented system Synthetica-Beta. They stand in for PubMed in the sandbox's follow-up round. No real study.",
+  "papers": [
+    {
+      "pmid": "999000001",
+      "title": "SYNTHETIC SANDBOX FIXTURE: invented follow-up validation paper",
+      "text": "SYNTHETIC SANDBOX FIXTURE: follow-up validation paper\nInvented data, not a real study. In an external validation we evaluated Synthetica-Beta for referable diabetic retinopathy in primary care. RESULTS: Using non-mydriatic images at the manufacturer's default operating point, per-patient sensitivity was 91.0% (95% CI, 88.0%-94.0%) and specificity was 88.0% (95% CI, 86.0-90.0)."
+    },
+    {
+      "pmid": "999000002",
+      "title": "SYNTHETIC SANDBOX FIXTURE: invented follow-up eye clinic paper",
+      "text": "SYNTHETIC SANDBOX FIXTURE: follow-up eye clinic paper\nInvented data, not a real study. We evaluated Synthetica-Beta for referable diabetic retinopathy in an eye clinic. RESULTS: Using non-mydriatic images at the manufacturer's default operating point, per-patient sensitivity was 94.0% (95% CI, 91.0%-97.0%) and specificity was 86.0% (95% CI, 83.0-89.0)."
+    }
+  ]
+}

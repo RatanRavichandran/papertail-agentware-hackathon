@@ -1,0 +1,45 @@
+{
+ "task": "extract",
+ "content_hash": "685fbda8069a63cc76aa6263741ff0bc47aff4417f16627bca04c16776a28daf",
+ "recorded_at": "2026-11-27T22:19:19+00:00",
+ "response": {
+  "id": "msg_011ChUD7WzXMomfBNbB6hBck",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"results\":[{\"system\":\"EyeArt\",\"condition\":\"not_stated\",\"setting\":\"primary_care\",\"threshold\":\"not_stated\",\"unit\":\"not_stated\",\"category_quotes\":{\"condition\":\"\",\"setting\":\"500 primary care patients with type 2 diabetes (T2DM)\",\"threshold\":\"\",\"unit\":\"\"},\"sensitivity\":{\"value\":0.982,\"quote\":\"with 98.2% sensitivity, 98.9% specificity, and 98.8% accuracy\"},\"specificity\":{\"value\":0.989,\"quote\":\"with 98.2% sensitivity, 98.9% specificity, and 98.8% accuracy\"},\"details\":[{\"field\":\"sample_size\",\"value\":\"500\",\"quote\":\"We performed a cross-sectional study of 500 primary care patients with type 2 diabetes (T2DM)\"},{\"field\":\"population\",\"value\":\"Primary care patients with type 2 diabetes\",\"quote\":\"500 primary care patients with type 2 diabetes (T2DM)\"},{\"field\":\"reference_standard\",\"value\":\"Ophthalmologist assessment\",\"quote\":\"an ophthalmologist (reference standard)\"},{\"field\":\"study_type\",\"value\":\"Cross-sectional study\",\"quote\":\"We performed a cross-sectional study of 500 primary care patients\"},{\"field\":\"limitations\",\"value\":\"Cohort restricted to gradable images\",\"quote\":\"In this cohort restricted to gradable images\"}]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3171,
+   "output_tokens": 1454,
+   "output_tokens_details": {
+    "thinking_tokens": 989
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

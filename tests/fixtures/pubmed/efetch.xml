@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2025//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd">
+<!-- SYNTHETIC TEST DATA. Written by hand for EvidencePulse tests. These are not
+     PubMed records: the systems, studies, numbers, PMIDs and DOIs are invented. -->
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation Status="MEDLINE" Owner="NLM">
+      <PMID Version="1">900000001</PMID>
+      <Article PubModel="Print">
+        <ArticleTitle>Synthetic record: accuracy of SynthRetina in primary care.</ArticleTitle>
+        <ELocationID EIdType="doi" ValidYN="Y">10.0000/synthetic.elocation.1</ELocationID>
+        <Abstract>
+          <AbstractText>SynthRetina had a sensitivity of 87.0% and a specificity of 90.0% for referable diabetic retinopathy.</AbstractText>
+          <CopyrightInformation>Synthetic copyright line.</CopyrightInformation>
+        </Abstract>
+      </Article>
+      <CommentsCorrectionsList>
+        <CommentsCorrections RefType="CommentIn">
+          <RefSource>Synthetic comment</RefSource>
+          <PMID Version="1">999999991</PMID>
+        </CommentsCorrections>
+      </CommentsCorrectionsList>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">900000001</ArticleId>
+        <ArticleId IdType="doi">10.0000/synthetic.1</ArticleId>
+      </ArticleIdList>
+      <ReferenceList>
+        <Reference>
+          <Citation>Synthetic reference.</Citation>
+          <ArticleIdList>
+            <ArticleId IdType="doi">10.0000/synthetic.reference</ArticleId>
+          </ArticleIdList>
+        </Reference>
+      </ReferenceList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation Status="MEDLINE" Owner="NLM">
+      <PMID Version="1">900000002</PMID>
+      <Article PubModel="Electronic">
+        <ArticleTitle>Synthetic record: <i>SynthRetina</i> for HbA<sub>1c</sub>-stratified screening.</ArticleTitle>
+        <ELocationID EIdType="pii" ValidYN="Y">synthetic-pii</ELocationID>
+        <ELocationID EIdType="doi" ValidYN="Y">10.0000/synthetic.2</ELocationID>
+        <Abstract>
+          <AbstractText Label="BACKGROUND" NlmCategory="BACKGROUND">Screening uses <b>fundus</b> photographs.</AbstractText>
+          <AbstractText Label="METHODS" NlmCategory="METHODS">We analysed 10<sup>3</sup> eyes
+              from patients with HbA<sub>1c</sub> results.</AbstractText>
+          <AbstractText Label="RESULTS" NlmCategory="RESULTS">Per-patient sensitivity was <i>87&#183;0%</i> (95% CI 82.0-91.0) and specificity <b><i>90.5</i></b>%.</AbstractText>
+          <AbstractText Label="UNLABELLED">An unlabelled closing remark.</AbstractText>
+        </Abstract>
+      </Article>
+      <OtherAbstract Type="Publisher" Language="fre">
+        <AbstractText>Resume synthetique.</AbstractText>
+      </OtherAbstract>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">900000002</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation Status="Publisher" Owner="NLM">
+      <PMID Version="1">900000003</PMID>
+      <Article PubModel="Print">
+        <ArticleTitle>Synthetic record: a letter about SynthRetina.</ArticleTitle>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">900000003</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedBookArticle>
+    <BookDocument>
+      <PMID Version="1">900000004</PMID>
+      <ArticleIdList>
+        <ArticleId IdType="bookaccession">NBK0000000</ArticleId>
+        <ArticleId IdType="doi">10.0000/synthetic.4</ArticleId>
+      </ArticleIdList>
+      <Book>
+        <Publisher><PublisherName>Synthetic Press</PublisherName></Publisher>
+        <BookTitle book="synthetic">Synthetic handbook of screening</BookTitle>
+        <ELocationID EIdType="doi" ValidYN="Y">10.0000/synthetic.whole-book</ELocationID>
+      </Book>
+      <ArticleTitle book="synthetic" part="ch1">Synthetic chapter: <i>SynthRetina</i> in clinics</ArticleTitle>
+      <Abstract>
+        <AbstractText Label="SUMMARY">SynthRetina read 10<sup>3</sup>
+            synthetic eyes.</AbstractText>
+        <AbstractText>A second section.</AbstractText>
+        <CopyrightInformation>Synthetic copyright line.</CopyrightInformation>
+      </Abstract>
+    </BookDocument>
+    <PubmedBookData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">900000004</ArticleId>
+      </ArticleIdList>
+    </PubmedBookData>
+  </PubmedBookArticle>
+  <PubmedArticle>
+    <MedlineCitation Status="Publisher" Owner="NLM">
+      <PMID Version="1">900000005</PMID>
+      <Article PubModel="Print">
+        <ArticleTitle>Synthetic record: only its references have a DOI.</ArticleTitle>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">900000005</ArticleId>
+      </ArticleIdList>
+      <ReferenceList>
+        <Reference>
+          <Citation>Synthetic reference.</Citation>
+          <ArticleIdList>
+            <ArticleId IdType="doi">10.0000/synthetic.reference.5</ArticleId>
+          </ArticleIdList>
+        </Reference>
+      </ReferenceList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation Status="Publisher" Owner="NLM">
+      <PMID Version="1">900000006</PMID>
+      <Article PubModel="Print">
+        <ArticleTitle>Synthetic record: a referenced DOI comes first.</ArticleTitle>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <ReferenceList>
+        <Reference>
+          <Citation>Synthetic reference.</Citation>
+          <ArticleIdList>
+            <ArticleId IdType="doi">10.0000/synthetic.reference.6</ArticleId>
+          </ArticleIdList>
+        </Reference>
+      </ReferenceList>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">900000006</ArticleId>
+        <ArticleId IdType="doi">10.0000/synthetic.6</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>
