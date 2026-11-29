@@ -520,7 +520,7 @@ def test_write_brief_and_export_trace_alone(store, drop, tmp_path):
     assert summary.brief_path is None and summary.trace_path is None
     write_brief(summary, tmp_path / "brief.md")
     export_trace(summary.run_id, tmp_path / "trace.jsonl", store, summary)
-    assert (tmp_path / "brief.md").read_text("utf-8").startswith("# EvidencePulse")
+    assert (tmp_path / "brief.md").read_text("utf-8").startswith("# Paper Trail")
     lines = (tmp_path / "trace.jsonl").read_text("utf-8").splitlines()
     assert json.loads(lines[0])["run_id"] == summary.run_id
     assert all(json.loads(line)["record"] == "event" for line in lines[1:])

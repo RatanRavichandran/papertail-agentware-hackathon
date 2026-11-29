@@ -253,7 +253,7 @@ def _section(lines: list[str], title: str, items: list[str]) -> None:
 
 
 def render_brief(summary: RunSummary) -> str:
-    lines = [f"# EvidencePulse reading brief, run {summary.run_id}", ""]
+    lines = [f"# Paper Trail reading brief, run {summary.run_id}", ""]
     if summary.mode == "sandbox":
         lines.append(
             "**Sandbox run.** Every claim, paper and model answer here is synthetic, "

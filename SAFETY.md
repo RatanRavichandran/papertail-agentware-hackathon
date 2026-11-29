@@ -1,4 +1,4 @@
-# EvidencePulse safety
+# Paper Trail safety
 
 Run the commands below from the repository root after installing the test
 dependencies with `python -m pip install -c constraints.txt -e ".[dev]"`.

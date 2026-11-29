@@ -1,4 +1,4 @@
-# EvidencePulse behavior and limits
+# Paper Trail behavior and limits
 
 ## What is mocked in sandbox mode
 

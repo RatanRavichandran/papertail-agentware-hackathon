@@ -498,7 +498,7 @@ def create_app(
     mock = sandbox or config.model_factory is not None
     config.database.parent.mkdir(parents=True, exist_ok=True)
     # The documentation pages would load scripts from another site.
-    app = FastAPI(title="EvidencePulse", docs_url=None, redoc_url=None, openapi_url=None)
+    app = FastAPI(title="Paper Trail", docs_url=None, redoc_url=None, openapi_url=None)
     app.state.config = config
     app.add_middleware(_Guard)
     # The other routes share one pool of threads, which they can fill.

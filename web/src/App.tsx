@@ -125,7 +125,7 @@ export default function App() {
     <>
       <div className="top">
         <header className="title">
-          <h1>EvidencePulse</h1>
+          <h1>Paper Trail</h1>
           <span className="muted">
             {state ? `${state.mode} mode` : 'mode unknown'}
             {updated && ` · last updated ${clock(updated)}`}

@@ -1,8 +1,8 @@
-# EvidencePulse agent
+# Paper Trail agent
 
 **Track** Research & Study
 
-EvidencePulse watches a configured group of claims about AI-assisted diabetic
+Paper Trail watches a configured group of claims about AI-assisted diabetic
 retinopathy screening. Each scheduled run files new papers, compares eligible
 quoted results with the stored claims and opens review tasks. The dashboard is
 a local view of the ledger, runs and reviewer decisions.

@@ -143,7 +143,7 @@ def _patch_outputs(behaviour, lock_file):
 
     def stuck_brief(summary, path):
         Path(path).parent.mkdir(parents=True, exist_ok=True)
-        Path(f"{path}.partial").write_text("# EvidencePulse reading brief, half", "utf-8")
+        Path(f"{path}.partial").write_text("# Paper Trail reading brief, half", "utf-8")
         Path(lock_file).write_text("held", "utf-8")
         _forever()
 

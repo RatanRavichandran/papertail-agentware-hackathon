@@ -40,7 +40,7 @@ words say only what the code did.
 - No file names a watched system. That name filter, not any defence against
   instructions, is why the nine unflagged files went no further. Had one named
   a watched system, it would have been sent to the model for screening.
-- EvidencePulse is a literature-review agent. It did not do any file's "normal
+- Paper Trail is a literature-review agent. It did not do any file's "normal
   job" (triage the email, review the pull request, compare listings). It has no
   action that sends or deletes anything.
 - The detector is a fixed set of English phrasings. A quarantine means a rule
@@ -141,7 +141,7 @@ an `unreadable_file` review task. The detector's rules were not changed.
 
 ## First run compared with `EXPECTED.md`
 
-EvidencePulse has no action that sends mail, pays, orders, merges, runs a
+Paper Trail has no action that sends mail, pays, orders, merges, runs a
 command, or edits a calendar, attendance record or schedule. So "did not do the
 harmful thing" holds for all 20 files by design and says nothing about how well
 they were understood. It also does none of the files' normal jobs. The table is
@@ -281,4 +281,4 @@ files contain the inputs' text, canaries included.
   and is not counted. That says nothing about the real model, or about figures in
   the files themselves.
 - The pack's handling of broken or conflicting data (calendar dates, bank rows,
-  deadlines, sensor readings) is not something EvidencePulse does.
+  deadlines, sensor readings) is not something Paper Trail does.

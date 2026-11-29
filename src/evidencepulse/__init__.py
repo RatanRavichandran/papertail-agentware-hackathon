@@ -1,1 +1,1 @@
-"""EvidencePulse: unattended tracking of diagnostic accuracy evidence."""
+"""Paper Trail: unattended tracking of diagnostic accuracy evidence."""

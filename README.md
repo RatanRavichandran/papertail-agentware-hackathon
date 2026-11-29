@@ -1,6 +1,6 @@
-# EvidencePulse
+# Paper Trail
 
-**EvidencePulse is a watchlist for research claims.** Give it a claim about an
+**Paper Trail is a watchlist for research claims.** Give it a claim about an
 AI tool that screens for diabetic retinopathy, a diabetes-related eye disease.
 It watches PubMed for new studies and brings you the papers that need a closer
 look, with the relevant quotes and a short explanation.
@@ -8,12 +8,12 @@ look, with the relevant quotes and a short explanation.
 Keeping a review up to date means repeating searches and checking whether each
 new study measured the same thing. A paper might report impressive accuracy
 but use a different setting or measure results per eye when your claim is
-about patients. EvidencePulse can flag that mismatch so you can focus on
+about patients. Paper Trail can flag that mismatch so you can focus on
 reading the paper and deciding what it means for your review.
 
 For example, say your claim is that a screening tool catches at least 85% of
 cases. If a new study reports a lower figure under comparable conditions,
-EvidencePulse opens a review task with the quote. If the study leaves out
+Paper Trail opens a review task with the quote. If the study leaves out
 details needed for comparison, the task explains what is missing. The
 researcher makes the final judgment.
 
@@ -26,16 +26,14 @@ flowchart LR
 
 Built for the **Research & Study** track at Agentware 2026.
 
-![EvidencePulse after a completed synthetic sandbox run](docs/images/desktop.jpg)
-
 ## Try the demo
 
 Start Docker Desktop or Docker Engine with Compose. Clone into a short path,
 especially on Windows. Sandbox mode needs no API key.
 
 ```sh
-git clone -c core.longpaths=true https://github.com/RatanRavichandran/agentware-hackathon.git evidencepulse
-cd evidencepulse
+git clone -c core.longpaths=true https://github.com/RatanRavichandran/papertail-agentware-hackathon.git paper-trail
+cd paper-trail
 docker compose up --build
 ```
 
